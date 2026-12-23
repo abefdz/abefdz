@@ -22,6 +22,16 @@ I currently working as an instructor in digital skills at a local arts and digit
 
 I design and develop **simple static webs**, such portfolios, landing pages or corporate websites, as well as **dynamic applications** that integrate relational databases, featuring fully multimedia user interface that adapts content to the screen resolution. And of course, i can help you **fix issues** in your code.
 
+## Technologies and tools
+
+I specialize in web development using **PHP** and **SQL databases**. I build web interfaces using _HTML5_, _CSS3_ and _JavaScript_, applying techniques like **_Flexbox_** and **_media queries_** to create responsive designs.
+
+I currently don’t work with PHP frameworks like Laravel or Symfony. I’m working on it!
+
+My academic knowledge gives me a solid background to work on small projects with other programming languages, such as Python or Java. I'm always open to **new technological challenges** and willing to expand my skills through self-directed learning to contribute to new projects.
+
+I use **_Figma_** as my primary UI/UX design tool for creating web interfaces, complemented by **graphic design** and **vector illustration** software to develop custom visual asset.
+
 ## Contact
 
 Feel free to reach out in Spanish or English, however please keep in mind that i'm comfortable reading and writing in English, my speaking and listening skills are more limited.
