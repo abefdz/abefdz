@@ -32,6 +32,8 @@ My academic knowledge gives me a solid background to work on small projects with
 
 I use **_Figma_** as my primary UI/UX design tool for creating web interfaces, complemented by **graphic design** and **vector illustration** software to develop custom visual asset.
 
+![php](https://img.shields.io/badge/PHP-58799D) ![Model-View-Controller](https://img.shields.io/badge/MVC-58799D) ![Oriented-Object Programming](https://img.shields.io/badge/OOP-58799D) ![SQL](https://img.shields.io/badge/SQL-A8BBCF) ![PHP Data Object](https://img.shields.io/badge/PDO-A8BBCF) ![MySQL](https://img.shields.io/badge/MySQL-A8BBCF) ![MariaDB](https://img.shields.io/badge/MariaDB-A8BBCF) ![HTML5](https://img.shields.io/badge/HTML5-9FC9D6) ![CSS3](https://img.shields.io/badge/CSS3-9FC9D6) ![JavaScript](https://img.shields.io/badge/JavaScript-9FC9D6) ![Figma](https://img.shields.io/badge/Figma-57929F) ![GIMP](https://img.shields.io/badge/GIMP-57929F) ![Inkscape](https://img.shields.io/badge/Inkscape-57929F) ![Git](https://img.shields.io/badge/Git-ffffff) ![Github](https://img.shields.io/badge/Github-ffffff)
+
 ## Contact
 
 Feel free to reach out in Spanish or English, however please keep in mind that i'm comfortable reading and writing in English, my speaking and listening skills are more limited.
